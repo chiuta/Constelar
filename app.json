@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "constelar",
   "name": "Constelar — companioni AI cu memorie reală, stocată local",
-  "version": "2.2.3",
+  "version": "2.2.5",
   "updated": "2026-11-22",
   "description": "Companioni AI cu memorie persistentă. Fără cont, fără server, fără telemetrie — memoria și conversațiile rămân pe dispozitivul tău; textul pleacă spre un AI extern doar dacă îl alegi tu.",
   "egress": [
@@ -46,12 +46,13 @@
     "constelar_pollinations_ok_v1",
     "constelar_state_v1"
   ],
-  "sizeBytes": 1057824,
-  "sha256": "64602ae6be2d1b663d40364853c44293381c1581a2468ccc9943d733de9cdcca",
+  "sizeBytes": 1057420,
+  "sha256": "93a93394e10f18f0a135dcc4fbdd40eda883fa2c54928c4c4cfdc690b84ca155",
   "csp": {
     "present": true,
     "directives": {
-      "default-src": "'none'",
+      "default-src": "''",
+      "upgrade-insecure-requests'none'": "''",
       "script-src": "'self' 'wasm-unsafe-eval' sha256×9",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data: blob:",
@@ -63,8 +64,7 @@
       "object-src": "'none'",
       "frame-src": "'none'",
       "base-uri": "'none'",
-      "form-action": "'self'",
-      "upgrade-insecure-requests": "''"
+      "form-action": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'self' https: http://localhost:* http://127.0.0.1:*"

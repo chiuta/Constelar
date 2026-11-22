@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.2.3 · **Utolsó frissítés:** 2026-11-19
+**Verzió:** 2.2.5 · **Utolsó frissítés:** 2026-11-22
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -43,7 +43,7 @@ A Constelar egy alkalmazás (opcionálisan PWA), amelyben egy vagy több MI-„t
 
 ## Adatvédelem és hálózat
 
-- **Helyi tárolás:** `localStorage`, `constelar_state_v1` kulcs (társak, emlékek, beszélgetések, beállítások; az API-kulcs nélkül: a kulcs a `sessionStorage`-ban marad (a lap bezárásáig), vagy – csak ha bejelölöd a „Megjegyzés ezen az eszközön” opciót – a külön `constelar_apikey_persist` kulcsban). Az el nem küldött üzenetek piszkozatai külön, a `constelar_drafts_v1` kulcsban tárolódnak (küldéskor törlődnek). Az alkalmazás teszteli a `localStorage` elérhetőségét, és figyelmeztet, ha nem működik. Nincsenek sütik.
+- **Helyi tárolás:** `localStorage`, `constelar_state_v1` kulcs (társak, emlékek, beszélgetések és beállítások; API-kulcs nélkül). Az API-kulcs a lap bezárásáig a `sessionStorage`-ban marad, vagy titkosítva a jelszavas trezorba kerül, ha bekapcsolod. Az el nem küldött piszkozatok a `constelar_drafts_v1` kulcsot használják, és küldéskor törlődnek. Az alkalmazás ellenőrzi a `localStorage` elérhetőségét, és figyelmeztet, ha nem érhető el. Nincsenek sütik.
 - **Kapcsolatba lépő gazdagépek, csak a te műveletedre:**
   - a választott MI-szolgáltató: `api.anthropic.com`, `api.openai.com` vagy más Base URL (az előbeállításokban az `openrouter.ai` is), az üzeneteket és a kulcsot közvetlenül a böngészőből küldve;
   - `text.pollinations.ai`, ha a Pollinationst választod (az alkalmazás egyszer kér hozzájárulást) — Ez a Pollinations klasszikus, névtelen API-ja: IP-nként korlátozott, rendelkezésre állási garancia nélkül; az újabb `gen.pollinations.ai` kulcsot igényel.

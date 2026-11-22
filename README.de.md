@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.2.3 · **Zuletzt aktualisiert:** 2026-11-19
+**Version:** 2.2.5 · **Zuletzt aktualisiert:** 2026-11-22
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -43,7 +43,7 @@ Constelar ist eine Anwendung (optional als PWA), in der du einen oder mehrere KI
 
 ## Datenschutz und Netzwerk
 
-- **Lokale Speicherung:** `localStorage`, Schlüssel `constelar_state_v1` (Begleiter, Erinnerungen, Unterhaltungen, Einstellungen; ohne den API-Schlüssel: Der Schlüssel liegt im `sessionStorage` (bis zum Schließen des Tabs) oder, nur wenn du „Auf diesem Gerät merken“ aktivierst, im separaten Schlüssel `constelar_apikey_persist`). Entwürfe ungesendeter Nachrichten werden getrennt im Schlüssel `constelar_drafts_v1` gespeichert (beim Senden gelöscht). Die Anwendung prüft die Verfügbarkeit von `localStorage` und warnt, falls es nicht funktioniert. Keine Cookies.
+- **Lokale Speicherung:** `localStorage`, Schlüssel `constelar_state_v1` (Begleiter, Erinnerungen, Gespräche und Einstellungen; ohne API-Schlüssel). Der API-Schlüssel bleibt bis zum Schließen dieses Tabs im `sessionStorage` oder wird verschlüsselt im Passwort-Tresor gespeichert, wenn du ihn aktivierst. Ungesendete Nachrichtenentwürfe liegen in `constelar_drafts_v1` und werden beim Senden gelöscht. Die App prüft `localStorage` und warnt, falls es nicht verfügbar ist. Keine Cookies.
 - **Kontaktierte Hosts, nur auf deine Aktion hin:**
   - der gewählte KI-Anbieter: `api.anthropic.com`, `api.openai.com` oder eine andere Base URL (einschließlich `openrouter.ai` in den Voreinstellungen), wobei Nachrichten und Schlüssel direkt aus dem Browser gesendet werden;
   - `text.pollinations.ai`, wenn du Pollinations wählst (die Anwendung fragt einmalig nach der Zustimmung) — Das ist die klassische anonyme Pollinations-API: pro IP begrenzt, ohne Verfügbarkeitsgarantie; das neuere `gen.pollinations.ai` verlangt einen Schlüssel.

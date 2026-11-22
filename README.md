@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.2.3 · **Last updated:** 2026-11-19
+**Version:** 2.2.5 · **Last updated:** 2026-11-22
 
 **Status:** stable (2.0.1). AI providers and WebLLM were not checked against real servers in this review.
 
@@ -48,7 +48,7 @@ Constelar is an app (optionally a PWA) in which you create one or more AI "compa
 
 ## Privacy and network
 
-- **Local storage:** `localStorage`, key `constelar_state_v1` (companions, memories, conversations, settings; without the API key: the key is kept in `sessionStorage` (until the tab is closed), or in the separate key `constelar_apikey_persist` only if you tick “Remember on this device”). Drafts of unsent messages are kept separately, in the key `constelar_drafts_v1` (deleted on sending). The app tests the availability of `localStorage` and warns if it does not work. No cookies.
+- **Local storage:** `localStorage`, key `constelar_state_v1` (companions, memories, conversations and settings; no API key). The API key stays in `sessionStorage` until this tab closes, or is stored encrypted in the password vault when you enable it. Unsent message drafts use `constelar_drafts_v1` and are deleted when sent. The app tests `localStorage` and warns if it is unavailable. No cookies.
 - **Hosts contacted, only on your action:**
   - the chosen AI provider: `api.anthropic.com`, `api.openai.com` or another Base URL (including `openrouter.ai` in the presets), with the messages and the key sent directly from the browser;
   - `text.pollinations.ai`, if you choose Pollinations (the app asks for consent once) — This is Pollinations' classic anonymous API: limited per IP, no uptime guarantee; the newer `gen.pollinations.ai` requires a key.

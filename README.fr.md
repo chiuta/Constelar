@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.2.3 · **Dernière mise à jour :** 2026-11-19
+**Version :** 2.2.5 · **Dernière mise à jour :** 2026-11-22
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -43,7 +43,7 @@ Constelar est une application (PWA en option) dans laquelle vous créez un ou pl
 
 ## Confidentialité et réseau
 
-- **Stockage local :** `localStorage`, clé `constelar_state_v1` (compagnons, souvenirs, conversations, paramètres ; sans la clé API : la clé est conservée dans `sessionStorage` (jusqu’à la fermeture de l’onglet) ou, uniquement si vous cochez « Mémoriser sur cet appareil », dans la clé séparée `constelar_apikey_persist`). Les brouillons de messages non envoyés sont conservés séparément, dans la clé `constelar_drafts_v1` (supprimés à l'envoi). L'application teste la disponibilité de `localStorage` et avertit s'il ne fonctionne pas. Pas de cookies.
+- **Stockage local :** `localStorage`, clé `constelar_state_v1` (compagnons, souvenirs, conversations et paramètres ; sans clé API). La clé API reste dans `sessionStorage` jusqu’à la fermeture de cet onglet, ou est conservée chiffrée dans le coffre avec mot de passe si vous l’activez. Les brouillons non envoyés utilisent `constelar_drafts_v1` et sont supprimés à l’envoi. L’application vérifie `localStorage` et avertit s’il n’est pas disponible. Pas de cookies.
 - **Hôtes contactés, uniquement sur votre action :**
   - le fournisseur d'IA choisi : `api.anthropic.com`, `api.openai.com` ou une autre Base URL (y compris `openrouter.ai` dans les préréglages), avec les messages et la clé envoyés directement depuis le navigateur ;
   - `text.pollinations.ai`, si vous choisissez Pollinations (l'application demande le consentement une seule fois) ; C'est l'API classique anonyme de Pollinations : limitée par IP, sans garantie de disponibilité ; le nouveau `gen.pollinations.ai` exige une clé.

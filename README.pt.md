@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 2.2.3 · **Última atualização:** 2026-11-19
+**Versão:** 2.2.5 · **Última atualização:** 2026-11-22
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -43,7 +43,7 @@ O Constelar é uma aplicação (PWA opcional) em que cria um ou vários «compan
 
 ## Privacidade e rede
 
-- **Armazenamento local:** `localStorage`, chave `constelar_state_v1` (companheiros, memórias, conversas, definições; sem a chave API: a chave fica em `sessionStorage` (até fechar o separador) ou, só se marcar «Lembrar neste dispositivo», na chave separada `constelar_apikey_persist`). Os rascunhos de mensagens não enviadas ficam guardados em separado, na chave `constelar_drafts_v1` (eliminados ao enviar). A aplicação testa a disponibilidade do `localStorage` e avisa se não funcionar. Sem cookies.
+- **Armazenamento local:** `localStorage`, chave `constelar_state_v1` (companheiros, memórias, conversas e definições; sem chave API). A chave API fica em `sessionStorage` até fechares este separador ou é guardada cifrada no cofre com palavra-passe se o ativares. Os rascunhos não enviados usam `constelar_drafts_v1` e são eliminados ao enviar. A aplicação testa `localStorage` e avisa se não estiver disponível. Sem cookies.
 - **Anfitriões contactados, apenas por ação sua:**
   - o fornecedor de IA escolhido: `api.anthropic.com`, `api.openai.com` ou outro Base URL (incluindo `openrouter.ai` nas predefinições), com as mensagens e a chave enviadas diretamente do navegador;
   - `text.pollinations.ai`, se escolher o Pollinations (a aplicação pede o consentimento uma única vez) — É a API clássica anónima da Pollinations: limitada por IP, sem garantia de disponibilidade; a nova `gen.pollinations.ai` exige uma chave.

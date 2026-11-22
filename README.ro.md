@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.2.3 · **Ultima actualizare:** 2026-11-19
+**Versiune:** 2.2.5 · **Ultima actualizare:** 2026-11-22
 
 **Stare:** stabilă (2.0.1). Furnizorii AI și WebLLM nu au fost verificați cu servere reale în această recenzie.
 
@@ -48,7 +48,7 @@ Constelar este o aplicație (PWA opțională) în care creați unul sau mai mul�
 
 ## Confidențialitate și rețea
 
-- **Stocare locală:** `localStorage`, cheia `constelar_state_v1` (companioni, memorii, conversații, setări; fără cheia API: cheia se păstrează în `sessionStorage` (până la închiderea filei) sau, doar dacă bifați „Ține minte pe acest dispozitiv”, în cheia separată `constelar_apikey_persist`). Ciornele mesajelor netrimise se păstrează separat, în cheia `constelar_drafts_v1` (se șterg la trimitere). Aplicația testează disponibilitatea `localStorage` și avertizează dacă nu funcționează. Fără cookie-uri.
+- **Stocare locală:** `localStorage`, cheia `constelar_state_v1` (companioni, memorii, conversații și setări; fără cheia API). Cheia API rămâne în `sessionStorage` până la închiderea filei sau se păstrează criptat în seiful cu parolă dacă îl activezi. Ciornele mesajelor netrimise folosesc `constelar_drafts_v1` și se șterg la trimitere. Aplicația testează `localStorage` și avertizează dacă nu este disponibil. Fără cookie-uri.
 - **Hosturi contactate, doar la acțiunea dumneavoastră:**
   - furnizorul AI ales: `api.anthropic.com`, `api.openai.com` sau alt Base URL (inclusiv `openrouter.ai` în presetări), cu mesajele și cheia trimise direct din browser;
   - `text.pollinations.ai`, dacă alegeți Pollinations (aplicația cere acordul o singură dată) — Este API-ul clasic anonim Pollinations: limitat pe IP, fără garanție de disponibilitate; noul `gen.pollinations.ai` cere cheie.
