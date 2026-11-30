@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.2.5 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.2.6 · **Ultima actualizare:** 2026-11-30
 
 **Stare:** stabilă (2.0.1). Furnizorii AI și WebLLM nu au fost verificați cu servere reale în această recenzie.
 

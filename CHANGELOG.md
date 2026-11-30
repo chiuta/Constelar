@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## 2.2.6 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 2.2.3 — 2026-11-19
 
 - Cu stocarea blocată în browser (cookie-uri și date de site interzise, WebView fără stocare), aplicația pornește acum fără eroare: kitul 1.8.1 pune în loc o stocare în memorie, valabilă până la închiderea paginii (verificat cu `localStorage` care aruncă `SecurityError`; constatat de bateria adversarială din 19 noiembrie 2026)
