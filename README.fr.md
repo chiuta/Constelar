@@ -58,7 +58,7 @@ Téléchargez `index.html` (et en option `sw.js`, pour l'installation comme appl
 
 ## Licence
 
-MIT pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences. Le contenu créé par l'utilisateur lui appartient.
+Apache-2.0 pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences. Le contenu créé par l'utilisateur lui appartient.
 
 ## Audit
 

@@ -73,7 +73,7 @@ Download `index.html` (optionally also `sw.js`, for installing as an app on an H
 
 ## License
 
-MIT for the code and structure of the app — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses. Content created by the user remains theirs.
+Apache-2.0 for the code and structure of the app — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses. Content created by the user remains theirs.
 
 ## Audit
 

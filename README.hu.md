@@ -58,7 +58,7 @@ Töltsd le az `index.html` fájlt (opcionálisan az `sw.js`-t is, HTTPS-kiszolg�
 
 ## Licenc
 
-MIT az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licencüket. A felhasználó által létrehozott tartalom a felhasználóé marad.
+Apache-2.0 az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licencüket. A felhasználó által létrehozott tartalom a felhasználóé marad.
 
 ## Audit
 
