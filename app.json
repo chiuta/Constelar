@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "constelar",
   "name": "Constelar — companioni AI cu memorie reală, stocată local",
-  "version": "2.2.6",
-  "updated": "2026-11-30",
+  "version": "2.2.7",
+  "updated": "2026-12-13",
   "description": "Companioni AI cu memorie persistentă, stocată local. Fără cont, fără server, fără telemetrie; textul pleacă spre un AI extern doar dacă îl alegi tu.",
   "egress": [
     {
@@ -47,7 +47,7 @@
     "constelar_state_v1"
   ],
   "sizeBytes": 1083964,
-  "sha256": "a8feeb9ec71faece22e5f81b95124983b7f8195767e74ab6eb217b39223f23e7",
+  "sha256": "e9c893b3582b10b04eb610852df057045dc092307f47ea243836db546a55272d",
   "csp": {
     "present": true,
     "directives": {
@@ -104,7 +104,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
