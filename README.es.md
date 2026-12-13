@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Privacidad:** La memoria y las conversaciones de tus compañeros se guardan en el localStorage de este navegador como texto plano, sin cifrar (clave constelar_state_v1). Cualquiera con acceso a este dispositivo o perfil del navegador, o cualquier script que se ejecute en esta página, puede leerlas. No guardes aquí información sensible en un dispositivo compartido. Esta app no sustituye las relaciones humanas ni la ayuda profesional; si estás en apuros, contacta con alguien de confianza o con los servicios de emergencia (112 en la UE).
+
 **Versión:** 2.2.7 · **Última actualización:** 2026-12-13
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

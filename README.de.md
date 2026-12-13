@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Datenschutz:** Gedächtnis und Gespräche Ihrer Begleiter werden im localStorage dieses Browsers als einfacher, unverschlüsselter Text gespeichert (Schlüssel constelar_state_v1). Jeder mit Zugriff auf dieses Gerät oder Browserprofil sowie jedes auf dieser Seite laufende Skript kann sie lesen. Speichern Sie hier auf geteilten Geräten keine sensiblen Informationen. Diese App ersetzt weder menschliche Beziehungen noch professionelle Hilfe; wenn es Ihnen schlecht geht, wenden Sie sich an eine Vertrauensperson oder den Notruf (112 in der EU).
+
 **Version:** 2.2.7 · **Zuletzt aktualisiert:** 2026-12-13
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
