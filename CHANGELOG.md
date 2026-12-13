@@ -1,5 +1,10 @@
 # Jurnal de modificări
 
+## Neversionat — 2026-12-13
+
+- Robustețe: importul de date refuză fișierele peste 50 MB (mesajul existent „Import eșuat”) fără să schimbe starea
+- Teste: tests/import-guard.test.mjs (fișier uriaș, JSON stricat)
+
 ## 2.2.7 — 2026-12-13
 
 - Securitate: cheia API pleacă doar spre destinația pentru care a fost introdusă (un fișier importat nu mai poate schimba destinația); SEO: canonical, Open Graph, JSON-LD, robots.txt, sitemap.xml.
