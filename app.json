@@ -46,14 +46,14 @@
     "constelar_pollinations_ok_v1",
     "constelar_state_v1"
   ],
-  "sizeBytes": 1121719,
-  "sha256": "0aceae5b37d73e3593e5a9a40d533caaf075bb42c56b0ded04db34edc9e555cf",
+  "sizeBytes": 1124157,
+  "sha256": "60b0e965f13614f18fc45a40d896d32293b24485979cb0200dd817656c5fad77",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "upgrade-insecure-requests": "''",
-      "script-src": "'self' 'wasm-unsafe-eval' sha256×9",
+      "script-src": "'self' 'wasm-unsafe-eval' sha256×10",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "'self' data:",

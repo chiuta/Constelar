@@ -27,16 +27,17 @@
  */
 
 const CACHE_PREFIX = "constelar-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v10";
+const CACHE_NAME = CACHE_PREFIX + "v10.u1";
 const SHELL_URL = "./index.html";
 
+/*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener("install", (event) => {
-  self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       // nu eșuăm instalarea dacă fetch-ul inițial dă greș (ex. offline la prima instalare) —
       // worker-ul tot se instalează, doar fără cache pre-populat încă
-      return cache.add(SHELL_URL).catch(() => {});
+      return cache.add(new Request(SHELL_URL,{cache:'reload'})).catch(() => {});
     })
   );
 });
