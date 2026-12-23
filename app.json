@@ -46,8 +46,8 @@
     "constelar_pollinations_ok_v1",
     "constelar_state_v1"
   ],
-  "sizeBytes": 1124176,
-  "sha256": "791341bfe7213e465f404581aa54b4aee6de3a4738be192ced4892bbb77ca1cd",
+  "sizeBytes": 1124169,
+  "sha256": "e2b32a9d5556beb42b84b3ba0f53fe3f7161d70beb48d94ce89d713c47766bd4",
   "csp": {
     "present": true,
     "directives": {
