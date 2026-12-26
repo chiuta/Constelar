@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## 2.3.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## 2.2.7 — 2026-12-13
 
 - Securitate: cheia API pleacă doar spre destinația pentru care a fost introdusă (un fișier importat nu mai poate schimba destinația); SEO: canonical, Open Graph, JSON-LD, robots.txt, sitemap.xml.

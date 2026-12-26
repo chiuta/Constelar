@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Riservatezza:** La memoria e le conversazioni dei tuoi compagni sono salvate nel localStorage di questo browser come testo semplice, non cifrato (chiave constelar_state_v1). Chiunque abbia accesso a questo dispositivo o profilo del browser, o qualsiasi script eseguito in questa pagina, può leggerle. Non conservare qui informazioni sensibili su un dispositivo condiviso. L'app non sostituisce le relazioni umane né l'aiuto professionale; se sei in difficoltà, rivolgiti a una persona di fiducia o ai soccorsi (112 nell'UE).
 
-**Versione:** 2.2.7 · **Ultimo aggiornamento:** 2026-12-13
+**Versione:** 2.3.0 · **Ultimo aggiornamento:** 2026-12-26
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
