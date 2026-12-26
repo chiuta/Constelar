@@ -3,6 +3,7 @@
 ## 2.3.1 — 2026-12-26
 
 - Nucleul AI comun (fff-ai) nu mai folosește generatoare asincrone și `for await` (sintaxă ES2018), deci pagina se încadrează din nou în pragul de compatibilitate ES2017 (înainte, scriptul comun nu putea fi citit în browserele vechi, de ex. Chrome 55 sau Firefox 52). Răspunsul curge la fel, bucată cu bucată, iar anularea și erorile se tratează identic.
+- Actualizare sigură: dacă pagina nu se descarcă la instalarea versiunii noi, instalarea eșuează și rămân versiunea veche și cache-ul ei (înainte, bara „versiune nouă” apărea oricum, iar „Actualizează” fără conexiune lăsa pagina de eroare a browserului).
 
 ## 2.3.0 — 2026-12-26
 

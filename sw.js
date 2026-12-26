@@ -34,11 +34,9 @@ const SHELL_URL = "./index.html";
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      // nu eșuăm instalarea dacă fetch-ul inițial dă greș (ex. offline la prima instalare) —
-      // worker-ul tot se instalează, doar fără cache pre-populat încă
-      return cache.add(new Request(SHELL_URL,{cache:'reload'})).catch(() => {});
-    })
+    // pagina e esențială: dacă nu se descarcă, instalarea eșuează și rămân worker-ul și cache-ul vechi
+    // (la prima vizită, înregistrarea se reîncearcă la următoarea deschidere)
+    caches.open(CACHE_NAME).then((cache) => cache.add(new Request(SHELL_URL,{cache:'reload'})))
   );
 });
 
