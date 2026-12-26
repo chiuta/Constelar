@@ -27,7 +27,7 @@
  */
 
 const CACHE_PREFIX = "constelar-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v10.u3c0499cf";
+const CACHE_NAME = CACHE_PREFIX + "v10.ub156efa4";
 const SHELL_URL = "./index.html";
 
 /*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});

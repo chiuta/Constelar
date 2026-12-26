@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Confidențialitate:** Memoria și conversațiile însoțitorilor tăi sunt păstrate în localStorage-ul acestui browser ca text simplu, necriptat (cheia constelar_state_v1). Oricine are acces la acest dispozitiv sau profil de browser, sau orice script care rulează în această pagină, le poate citi. Nu păstra aici informații sensibile pe un dispozitiv partajat. Aplicația nu înlocuiește relațiile cu oamenii și nici ajutorul specializat; dacă treci prin dificultăți, vorbește cu o persoană de încredere sau sună la 112.
 
-**Versiune:** 2.3.0 · **Ultima actualizare:** 2026-12-26
+**Versiune:** 2.3.1 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabilă (2.0.1). Furnizorii AI și WebLLM nu au fost verificați cu servere reale în această recenzie.
 
