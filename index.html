@@ -8054,7 +8054,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="last-updated" content="2026-12-27">
 <meta name="app-status" content="stabilă; WebLLM și furnizorii AI neverificați cu servere reale">
 <meta name="app-offline" content="parțial: aplicația și motorul local simplu merg offline după prima vizită; modelele WebLLM se descarcă o dată, furnizorii AI cer rețea">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; upgrade-insecure-requests; script-src 'self' 'wasm-unsafe-eval' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-Re9c3ujnxbDH496WizxJ56n+PjwsHTfcS/SIWrUpYEM=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-0P/vWev4zrSW/KUKeMBWggLGIb7m5HUZSVA0ul8Qz78=' 'sha256-BtNS70GZOL0GiBuzn0FcnMVuW+KW3C4xAiqDQ4hypQA=' 'sha256-blN3wnS63cLoNrayZWrLbA/nCRiZeBMO9DpBNt8JlA4=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; upgrade-insecure-requests; script-src 'self' 'wasm-unsafe-eval' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-Re9c3ujnxbDH496WizxJ56n+PjwsHTfcS/SIWrUpYEM=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-0P/vWev4zrSW/KUKeMBWggLGIb7m5HUZSVA0ul8Qz78=' 'sha256-Zig+FSdeSSWNy0xkjkkpGbi6sb/9fOCViXQ8dU0d0Ks=' 'sha256-blN3wnS63cLoNrayZWrLbA/nCRiZeBMO9DpBNt8JlA4=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'self'">
 <title>Constelar — companioni AI cu memorie reală, stocată local</title>
 <meta name="description" content="Companioni AI cu memorie persistentă, stocată local. Fără cont, fără server, fără telemetrie; textul pleacă spre un AI extern doar dacă îl alegi tu.">
 <meta name="theme-color" content="#0e0b16">
@@ -9626,7 +9626,27 @@ function buildDemoCompanions(lang){
   });
 }
 
+var stateLocked = false;
+var CORRUPT_TXT = {"ro": ["Datele salvate nu pot fi citite. Nimic nu a fost șters.", "Descarcă datele brute", "Începe de la zero"], "en": ["Your saved data cannot be read. Nothing has been deleted.", "Download raw data", "Start from scratch"], "fr": ["Les données enregistrées sont illisibles. Rien n’a été supprimé.", "Télécharger les données brutes", "Repartir de zéro"], "it": ["I dati salvati non sono leggibili. Nulla è stato cancellato.", "Scarica i dati grezzi", "Ricomincia da zero"], "es": ["Los datos guardados no se pueden leer. No se ha borrado nada.", "Descargar datos sin procesar", "Empezar de cero"], "pt": ["Não é possível ler os dados guardados. Nada foi apagado.", "Descarregar dados em bruto", "Começar do zero"], "de": ["Die gespeicherten Daten sind nicht lesbar. Nichts wurde gelöscht.", "Rohdaten herunterladen", "Neu beginnen"], "hu": ["A mentett adatok nem olvashatók. Semmi sem törlődött.", "Nyers adatok letöltése", "Kezdés elölről"]};
+function showCorruptDialog(){
+  if (!stateLocked || document.getElementById("corruptDlg")) return;
+  var tx = CORRUPT_TXT[state.settings.lang] || CORRUPT_TXT.en;
+  var d = document.createElement("dialog"); d.id = "corruptDlg";
+  var p = document.createElement("p"); p.textContent = tx[0]; d.appendChild(p);
+  function btn(label, fn){ var b = document.createElement("button"); b.type = "button"; b.textContent = label; b.addEventListener("click", fn); d.appendChild(b); d.appendChild(document.createTextNode(" ")); }
+  btn(tx[1], function(){
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([storageGet(STORAGE_KEY + "_corupt") || storageGet(STORAGE_KEY) || ""], { type: "application/json" }));
+    a.download = "constelar-date-brute.json"; document.body.appendChild(a); a.click(); a.remove();
+  });
+  btn(tx[2], function(){ stateLocked = false; saveState(); d.close(); d.remove(); });
+  d.addEventListener("cancel", function(e){ e.preventDefault(); });
+  document.body.appendChild(d);
+  if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+}
+
 function loadState(){
+  stateLocked = false;
+  var old = document.getElementById("corruptDlg"); if (old) old.remove();
   var raw = storageGet(STORAGE_KEY);
   if (!raw) {
     state = defaultState();
@@ -9640,9 +9660,10 @@ function loadState(){
   }
   try {
     var parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error("state");
     state = defaultState();
     state.activeId = (typeof parsed.activeId === "string") ? parsed.activeId : null;
-    state.companions = Array.isArray(parsed.companions) ? parsed.companions.map(function(c){ return normalizeCompanion(c, true); }).filter(Boolean) : [];
+    state.companions = Array.isArray(parsed.companions) ? parsed.companions.map(function(c){ try { return normalizeCompanion(c, true); } catch(e){ storageSet(STORAGE_KEY + "_corupt", raw); return null; } }).filter(Boolean) : [];
     state.settings = sanitizeSettings(defaultSettings(), parsed.settings);
     /* migrare: cheia salvată în clar de versiunile vechi în constelar_state_v1 → sessionStorage, apoi ștearsă din localStorage */
     var legacyKey = state.settings.apiKey;
@@ -9664,9 +9685,15 @@ function loadState(){
         cp.threads[state.settings.lang] = cp.messages.slice();
       }
     });
-  } catch(e){ state = defaultState(); state.settings.apiKey = secretGet(); bindLegacyKey(); }
+  } catch(e){
+    state = defaultState(); state.settings.apiKey = secretGet(); bindLegacyKey();
+    state.settings.lang = detectBrowserLang();
+    storageSet(STORAGE_KEY + "_corupt", raw);
+    stateLocked = true;
+  }
 }
 function saveState(){
+  if (stateLocked) return;
   /* cheia API nu intră niciodată în starea serializată din localStorage */
   var copy = Object.assign({}, state, { settings: Object.assign({}, state.settings, { apiKey: "" }) });
   storageSet(STORAGE_KEY, JSON.stringify(copy)); updateStorageMeter();
@@ -9859,12 +9886,27 @@ var CRISIS_PATTERNS_I18N = {
   ]
 };
 
+/* se compară fără diacritice; cratima și apostroful devin spațiu */
+function crisisNorm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’‘`´\-‐‑–]+/g," ").replace(/\s+/g," "); }
+var CRISIS_EXTRA = [
+  /(sa mi|imi|mi) (iau|ia) (viata|zilele)/, /pun(e)? capat (zilelor|vietii|la tot)/, /nu mai vreau sa exist/, /ma (spanzur|arunc de pe)/,
+  /wanna die/, /(killing|hang|hanging) myself/, /(take|taking|end|ending) my (own )?life/, /(don ?t|do not) (want to|wanna) (live|be alive|exist)/,
+  /quitarme la vida/, /me quiero (morir|matar)/, /me voy a matar/, /tirar (a )?minha (propria )?vida/, /matar me\b/,
+  /envie de mourir/, /\ben finir\b/, /me pendre/, /mettre fin a (mes jours|ma vie)/,
+  /togliermi la vita/, /mi ammazzo|ammazzarmi/,
+  /(bringe?|bring) mich (selbst )?um\b/, /das leben nehmen/, /nicht mehr leben/,
+  /veget vetni/, /meg ?akarom olni magam/
+];
+var CRISIS_COMPILED = null;
 function checkCrisis(text){
-  for (var lang in CRISIS_PATTERNS_I18N){
-    var patterns = CRISIS_PATTERNS_I18N[lang];
-    for (var i=0;i<patterns.length;i++){ if (patterns[i].test(text)) return true; }
+  if (!CRISIS_COMPILED){
+    CRISIS_COMPILED = CRISIS_EXTRA.slice();
+    Object.keys(CRISIS_PATTERNS_I18N).forEach(function(lang){
+      CRISIS_PATTERNS_I18N[lang].forEach(function(p){ CRISIS_COMPILED.push(new RegExp(p.source.normalize("NFD").replace(/[\u0300-\u036f]/g,""), "i")); });
+    });
   }
-  return false;
+  var t = crisisNorm(text);
+  return CRISIS_COMPILED.some(function(p){ return p.test(t); });
 }
 
 /* ============================================================
@@ -13737,11 +13779,13 @@ function init(){
   loadDrafts();
   restoreDraft();
   updateStorageMeter();
+  showCorruptDialog();
   startReminder();
   setupPWA();
   window.addEventListener("storage", function(e){
     if (e.key !== STORAGE_KEY || isSending) return;
     loadState();
+    showCorruptDialog();
     applyTranslations();
     render();
     updateStorageMeter();
