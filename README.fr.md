@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Confidentialité:** La mémoire et les conversations de vos compagnons sont stockées dans le localStorage de ce navigateur, en texte brut non chiffré (clé constelar_state_v1). Toute personne ayant accès à cet appareil ou à ce profil de navigateur, ou tout script exécuté sur cette page, peut les lire. Ne stockez pas ici d'informations sensibles sur un appareil partagé. Cette application ne remplace ni les relations humaines ni une aide professionnelle ; en cas de détresse, contactez un proche de confiance ou les secours (112 dans l'UE).
 
-**Version :** 2.3.1 · **Dernière mise à jour :** 2026-12-26
+**Version :** 2.3.2 · **Dernière mise à jour :** 2026-12-27
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
