@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Adatvédelem:** A társai memóriája és a beszélgetések ennek a böngészőnek a localStorage-ában tárolódnak, egyszerű, titkosítatlan szövegként (kulcs: constelar_state_v1). Bárki, aki hozzáfér ehhez az eszközhöz vagy böngészőprofilhoz, vagy bármely, ezen az oldalon futó szkript elolvashatja őket. Megosztott eszközön ne tároljon itt érzékeny információt. Az alkalmazás nem helyettesíti az emberi kapcsolatokat és a szakember segítségét; ha bajban van, forduljon bizalmas személyhez vagy a segélyhívóhoz (112 az EU-ban).
 
-**Verzió:** 2.3.2 · **Utolsó frissítés:** 2026-12-27
+**Verzió:** 2.3.3 · **Utolsó frissítés:** 2026-12-27
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

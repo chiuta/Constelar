@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Privacidade:** A memória e as conversas dos seus companheiros ficam guardadas no localStorage deste navegador como texto simples, sem cifra (chave constelar_state_v1). Qualquer pessoa com acesso a este dispositivo ou perfil do navegador, ou qualquer script executado nesta página, pode lê-las. Não guarde aqui informação sensível num dispositivo partilhado. Esta aplicação não substitui as relações humanas nem a ajuda profissional; se estiver em sofrimento, contacte alguém de confiança ou os serviços de emergência (112 na UE).
 
-**Versão:** 2.3.2 · **Última atualização:** 2026-12-27
+**Versão:** 2.3.3 · **Última atualização:** 2026-12-27
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Privacy:** Your companions' memory and conversations are stored in this browser's localStorage as plain, unencrypted text (key constelar_state_v1). Anyone with access to this device or browser profile, or any script running on this page, can read them. Do not store sensitive information here on a shared device. This app is not a substitute for human relationships or professional help; if you are in distress, contact someone you trust or emergency services (112 in the EU).
 
-**Version:** 2.3.2 · **Last updated:** 2026-12-27
+**Version:** 2.3.3 · **Last updated:** 2026-12-27
 
 **Status:** stable (2.0.1). AI providers and WebLLM were not checked against real servers in this review.
 
